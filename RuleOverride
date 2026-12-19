@@ -20,7 +20,8 @@ const CustomizationRule = [
   "DOMAIN-SUFFIX,mcdn.bilivideo.com,REJECT",
   "DOMAIN-SUFFIX,mcdn.bilivideo.cn,REJECT",
   "DOMAIN-SUFFIX,szbdyd.com,REJECT",
-  "DOMAIN-SUFFIX,e.beupisp.com,Emby"
+  "DOMAIN-SUFFIX,hk.tannel.asia,HK-BEUP® ISP"
+  
 ];
 
 const ENABLED_SERVICES = {
